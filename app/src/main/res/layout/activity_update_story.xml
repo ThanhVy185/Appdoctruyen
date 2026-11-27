@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/edtOldTitle"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Nhập tên truyện cũ"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/edtNewTitle"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Nhập tên truyện mới"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/edtNewContent"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:hint="Nhập nội dung cập nhật truyện"
+        android:inputType="textMultiLine"
+        android:gravity="top"
+        android:layout_marginTop="8dp"
+        android:background="@android:drawable/editbox_background"
+        android:padding="8dp" />
+
+    <Button
+        android:id="@+id/btnUpdateStory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cập nhật truyện"
+        android:backgroundTint="#8B009688"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>

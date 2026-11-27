@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+
+    >
+
+
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#8B009688"
+        app:title="Novel World"
+        app:titleTextColor="#F8F4F4" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/advt"
+            android:alpha="0.2" />  <!-- Điều chỉnh độ mờ tại đây -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        >
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="85dp"
+            android:drawableStart="@drawable/ic_jake"
+            android:drawableEnd="@drawable/ic_canhcut"
+            android:text="Thông Tin Thành Viên"
+            android:textColor="@android:color/black"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"/>
+
+        <TextView
+            android:id="@+id/tvMember1"
+            android:layout_width="wrap_content"
+            android:layout_height="100dp"
+            android:layout_gravity="left"
+            android:layout_marginBottom="50dp"
+            android:drawableLeft="@drawable/ic_prfire"
+            android:text="Đặng Thị Tuyết Trinh _ 23DH113721 _ Thiết kế các Layout. Làm toolbar."
+            android:textColor="@android:color/black"
+            android:textSize="20dp" />
+
+        <TextView
+            android:id="@+id/tvMember2"
+            android:layout_width="wrap_content"
+            android:layout_height="100dp"
+            android:layout_gravity="left"
+            android:layout_marginBottom="50dp"
+            android:drawableLeft="@drawable/ic_marceline"
+            android:text="Nguyễn Trà Thanh Vy _ 23DH114143 _ Khởi tạo các chức năng. Làm thêm, xóa, sửa truyện. Làm Splash Screen. "
+            android:textColor="@android:color/black"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/tvMember3"
+            android:layout_width="wrap_content"
+            android:layout_height="100dp"
+            android:layout_gravity="left"
+            android:drawableLeft="@drawable/finn"
+            android:text="Trần Thanh Sang _ 23DH114563 _ Database. Login/out."
+            android:textColor="@android:color/black"
+            android:textSize="20dp" /></LinearLayout>
+    </FrameLayout>
+
+</LinearLayout>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".RegisterActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#8B009688"
+        app:title="Novel World"
+        app:titleTextColor="#F8F4F4" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="96dp"
+        android:layout_marginRight="10dp"
+        android:gravity="center"
+        android:text="REGISTER INFORMATION"
+        android:textColor="#40B5A0"
+        android:textSize="30dp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/Name_Register"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginLeft="10sp"
+        android:layout_marginTop="20sp"
+        android:layout_marginRight="10sp"
+        android:ems="10"
+        android:hint="Ten dang nhap"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/Pass_Register"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginLeft="10sp"
+        android:layout_marginRight="10sp"
+        android:ems="10"
+        android:hint="Mat khau"
+        android:inputType="textPassword" />
+
+    <EditText
+        android:id="@+id/Pass_again_Register"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginLeft="10sp"
+        android:layout_marginRight="10sp"
+        android:ems="10"
+        android:hint="Xac nhan mat khau"
+        android:inputType="textPassword" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/Gioitinh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="20sp"
+            android:text="Gioi tinh"
+            android:textSize="18dp" />
+
+        <RadioGroup
+            android:id="@+id/radiogroup"
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/radio_Nam"
+                android:layout_width="78dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="100dp"
+                android:text="Nam" />
+
+
+
+        <RadioButton
+            android:id="@+id/radio_Nu"
+            android:layout_width="75dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:text="Nu" />
+
+        </RadioGroup>
+    </LinearLayout>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" >
+
+        <Button
+            android:id="@+id/btn_DangkyRegister"
+            android:layout_width="150sp"
+            android:layout_height="50sp"
+            android:layout_gravity="center"
+            android:layout_marginLeft="50sp"
+            android:layout_marginTop="10sp"
+            android:backgroundTint="#009688"
+            android:gravity="center"
+            android:text="ĐĂNG KÝ"
+            android:textSize="14sp"
+            app:cornerRadius="0sp" />
+
+        <Button
+            android:id="@+id/btn_LoginRegister"
+            android:layout_width="150sp"
+            android:layout_height="50sp"
+            android:layout_gravity="center"
+            android:layout_marginLeft="10sp"
+            android:layout_marginTop="10sp"
+            android:backgroundTint="#009688"
+            android:gravity="center"
+            android:text="CANCLE"
+            android:textSize="14sp"
+            app:cornerRadius="0sp" />
+    </TableRow>
+
+
+
+</LinearLayout>

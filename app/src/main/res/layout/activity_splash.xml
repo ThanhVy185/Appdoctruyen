@@ -1,0 +1,30 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F6F6">
+
+    <!-- Logo hoặc Hình ảnh -->
+    <ImageView
+        android:id="@+id/splash_logo"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_centerInParent="true"
+
+        android:layout_marginLeft="20sp"
+        android:src="@drawable/bmo_read_book" /> <!-- Thay "logo" bằng tên file logo của bạn -->
+
+    <!-- Tên ứng dụng -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/splash_logo"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="-10dp"
+        android:layout_marginEnd="105dp"
+        android:text="Novel World"
+        android:textColor="#11ABA4"
+        android:textSize="38sp"
+        android:textStyle="bold" />
+
+</RelativeLayout>

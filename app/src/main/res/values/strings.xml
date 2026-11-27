@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Doctruyen</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="content_conan">Conan là một câu chuyện trinh thám nổi tiếng về cậu bé thám tử bị teo nhỏ...</string>
+
+</resources>

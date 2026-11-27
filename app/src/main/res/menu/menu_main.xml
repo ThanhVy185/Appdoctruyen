@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        app:showAsAction="always"
+        android:id="@+id/mnsearch"
+        android:icon="@drawable/ic_search_black_24dp"
+        android:title="Search"
+        app:actionViewClass="android.widget.SearchView" />
+    <item
+        app:showAsAction="always"
+        android:icon="@drawable/ic_home"
+        android:title="Home"
+        android:id="@+id/mnHome"/>
+    <item
+        app:showAsAction="always"
+        android:title="Help"
+        android:id="@+id/mnHelp"
+        android:icon="@drawable/ic_info"/>
+
+
+
+
+</menu>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="story_images">
+        <item>@drawable/troianime</item>
+        <item>@drawable/tr__chi_m_thc_cao_cp</item>
+        <item>@drawable/congchuatoccam</item>
+        <item>@drawable/fairytail</item>
+        <item>@drawable/songoal</item>
+        <item>@drawable/yuri</item>
+
+    </string-array>
+</resources>
